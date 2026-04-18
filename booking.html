@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>Choose Your Seats</header>
+
+<div class="container">
+  
+  <h3 id="details"></h3>
+
+  <!-- SCREEN -->
+  <div class="screen">SCREEN THIS WAY</div>
+
+  <!-- Seats -->
+  <div id="seats"></div>
+
+  <p id="total">Total: ₹0</p>
+
+  <button onclick="openPayment()">Proceed</button>
+
+</div>
+
+<!-- Payment Modal -->
+<div id="payment" class="modal">
+  <div class="modal-content">
+    <h3>Payment</h3>
+
+    <label>
+      <input type="radio" name="pay" checked onclick="showCard()"> Card
+    </label>
+
+    <label>
+      <input type="radio" name="pay" onclick="showUPI()"> UPI
+    </label>
+
+    <div id="card">
+      <input type="text" placeholder="Card Number">
+      <input type="text" placeholder="CVV">
+    </div>
+
+    <div id="upi" style="display:none;">
+      <input type="text" placeholder="UPI ID">
+    </div>
+
+    <button onclick="pay()">Pay</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
